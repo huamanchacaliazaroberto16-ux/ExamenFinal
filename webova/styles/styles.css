@@ -1,0 +1,39 @@
+
+
+/* Para asegurar la compatibilidad de las animaciones en navegadores modernos, como Chrome, Firefox, Safari y Edge, se deben tener en cuenta los siguientes puntos:
+  
+  1. **Prefijos de navegador**: Aunque la mayoría de los navegadores modernos ya soportan animaciones CSS, es recomendable agregar prefijos específicos para garantizar que la animación funcione correctamente en versiones anteriores de los navegadores. Por ejemplo:
+     - `-webkit-` para Safari y versiones antiguas de Chrome.
+     - `-moz-` para Firefox.
+  
+  2. **Propiedades estándar**: Usamos propiedades estándar como `@keyframes`, `transition`, y `transform` que son ampliamente soportadas por los navegadores modernos. 
+   
+  3. **Pruebas cruzadas**: Es fundamental probar las animaciones en los navegadores más comunes para asegurarse de que se vean correctamente. Esto incluye verificar la fluidez de la animación en dispositivos móviles y de escritorio.
+   
+  4. **Fallbacks**: Si por alguna razón una animación no se puede ejecutar, deberíamos asegurarnos de que los elementos sigan siendo funcionales (por ejemplo, usando una transición más simple o un estado estático como fallback).
+  
+  5. **Compatibilidad con versiones de navegador**: Aunque la mayoría de los navegadores actuales soportan animaciones CSS, es importante revisar las estadísticas de uso de versiones de navegador para asegurarse de que la audiencia objetivo está usando una versión compatible. */
+@keyframes fadeInSlide {
+  0% {
+    opacity: 0;
+    transform: translateY(-50px); 
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0); 
+  }
+}
+
+.animate-banner {
+  animation: fadeInSlide 1s ease-out forwards; 
+}
+
+/* Efecto de Hover en Botones */
+button {
+  transition: all 0.3s ease; 
+}
+
+button:hover {
+  background-color: #00A6ED; 
+  transform: scale(1.05); 
+}
